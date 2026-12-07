@@ -34,7 +34,6 @@ kvkk-proje/
 │   └── schemas.py         # Pydantic veri doğrulama şemaları
 ├── frontend/
 │   └── streamlit_app.py   # Streamlit kullanıcı arayüzü ve 12 test senaryosu
-├── benchmark.py           # Precision, Recall, F1-Score ve Latency ölçüm betiği
 └── README.md
 ```
 
