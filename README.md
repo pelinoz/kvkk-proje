@@ -102,8 +102,3 @@ streamlit run frontend/streamlit_app.py
 *(Arayüz tarayıcıda `http://localhost:8501` adresinde otomatik açılır. Sol menüden **Simüle Mod** ile anahtar girmeden veya **Canlı Gemini API** seçip API anahtarınızı girerek test edebilirsiniz.)*
 
 ---
-
-
-```bash
-python benchmark.py
-```
